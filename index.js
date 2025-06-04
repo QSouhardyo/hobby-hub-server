@@ -26,10 +26,10 @@ async function run() {
     // await client.connect();
     // const foodCollection = client.db("hobbyDB").collection("groups");
     try {
-        // app.get("/all-groups", async (req, res) => {
-        //     const result = await foodCollection.find().toArray();
-        //     res.send(result);
-        // });
+        app.get("/all-groups", async (req, res) => {
+            const result = await foodCollection.find().toArray();
+            res.send(result);
+        });
 
         // app.get("/featured", async (req, res) => {
         //     const query = { status: "Available" };
