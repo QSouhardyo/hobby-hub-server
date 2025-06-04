@@ -31,14 +31,14 @@ async function run() {
             res.send(result);
         });
 
-        // app.get("/featured", async (req, res) => {
-        //     const query = { status: "Available" };
-        //     const options = {
-        //         sort: { expired_date: -1 },
-        //     };
-        //     const result = await foodCollection.find(query, options).toArray();
-        //     res.send(result);
-        // });
+        app.get("/featured", async (req, res) => {
+            const query = { status: "Available" };
+            const options = {
+                sort: { expired_date: -1 },
+            };
+            const result = await foodCollection.find(query, options).toArray();
+            res.send(result);
+        });
 
         // app.get("/group/:id", async (req, res) => {
         //     const params = req.params.id;
