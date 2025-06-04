@@ -11,7 +11,7 @@ app.use(express.json());
 // hobbyHubDB
 // FeIAOUIR36xEAd5k
 
-// const uri = "mongodb+srv://hobbyHubDB:FeIAOUIR36xEAd5k@cluster0.zihmzeh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+const uri = "mongodb+srv://hobbyHubDB:FeIAOUIR36xEAd5k@cluster0.zihmzeh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
 // Create a MongoClient with a MongoClientOptions object to set the Stable API version
 const client = new MongoClient(uri, {
