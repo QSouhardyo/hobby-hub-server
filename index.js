@@ -40,12 +40,12 @@ async function run() {
             res.send(result);
         });
 
-        // app.get("/group/:id", async (req, res) => {
-        //     const params = req.params.id;
-        //     const id = { _id: new ObjectId(params) };
-        //     const result = await foodCollection.findOne(id);
-        //     res.send(result);
-        // });
+        app.get("/group/:id", async (req, res) => {
+            const params = req.params.id;
+            const id = { _id: new ObjectId(params) };
+            const result = await foodCollection.findOne(id);
+            res.send(result);
+        });
 
         // app.post("/add-group", async (req, res) => {
         //     const body = req.body;
