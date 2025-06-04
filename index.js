@@ -47,11 +47,11 @@ async function run() {
             res.send(result);
         });
 
-        // app.post("/add-group", async (req, res) => {
-        //     const body = req.body;
-        //     const result = await foodCollection.insertOne(body);
-        //     res.send(result);
-        // });
+        app.post("/add-group", async (req, res) => {
+            const body = req.body;
+            const result = await foodCollection.insertOne(body);
+            res.send(result);
+        });
 
         // app.get("/my-group/:email", async (req, res) => {
         //     const email = req.params.email;
