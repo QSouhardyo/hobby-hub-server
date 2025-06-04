@@ -71,12 +71,12 @@ async function run() {
             res.send(result);
         });
 
-        // app.delete("/group/:id", async (req, res) => {
-        //     const id = req.params.id;
-        //     const query = { _id: new ObjectId(id) };
-        //     const result = await foodCollection.deleteOne(query);
-        //     res.send(result);
-        // });
+        app.delete("/group/:id", async (req, res) => {
+            const id = req.params.id;
+            const query = { _id: new ObjectId(id) };
+            const result = await foodCollection.deleteOne(query);
+            res.send(result);
+        });
 
         // something related to ping/admin. Comment that line also.
 
