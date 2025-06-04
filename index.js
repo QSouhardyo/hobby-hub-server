@@ -3,7 +3,7 @@ const express = require("express");
 const cors = require("cors");
 const { MongoClient, ServerApiVersion, ObjectId } = require("mongodb");
 const app = express();
-const port = process.env.PORT || ;
+const port = process.env.PORT || 3000;
 
 app.use(cors());
 app.use(express.json());
@@ -13,7 +13,7 @@ app.use(express.json());
 
 const uri = "mongodb+srv://hobbyHubDB:FeIAOUIR36xEAd5k@cluster0.zihmzeh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
-// Create a MongoClient with a MongoClientOptions object to set the Stable API version
+
 const client = new MongoClient(uri, {
     serverApi: {
         version: ServerApiVersion.v1,
@@ -23,8 +23,8 @@ const client = new MongoClient(uri, {
 });
 
 async function run() {
-    // await client.connect();
-    // const foodCollection = client.db("hobbyDB").collection("groups");
+
+    const foodCollection = client.db("hobbyDB").collection("groups");
     try {
         app.get("/all-groups", async (req, res) => {
             const result = await foodCollection.find().toArray();
@@ -78,13 +78,13 @@ async function run() {
             res.send(result);
         });
 
-        // something related to ping/admin. Comment that line also.
+
 
         console.log(
             "Pinged your deployment. You successfully connected to MongoDB!"
         );
     } finally {
-        // await client.close();
+
     }
 }
 run().catch(console.dir);
