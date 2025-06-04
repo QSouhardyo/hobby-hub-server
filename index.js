@@ -53,12 +53,12 @@ async function run() {
             res.send(result);
         });
 
-        // app.get("/my-group/:email", async (req, res) => {
-        //     const email = req.params.email;
-        //     const query = { user_email: email };
-        //     const result = await foodCollection.find(query).toArray();
-        //     res.send(result);
-        // });
+        app.get("/my-group/:email", async (req, res) => {
+            const email = req.params.email;
+            const query = { user_email: email };
+            const result = await foodCollection.find(query).toArray();
+            res.send(result);
+        });
 
         // app.put("/update-group/:id", async (req, res) => {
         //     const id = req.params.id;
