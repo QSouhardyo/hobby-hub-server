@@ -8,10 +8,9 @@ const port = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
-// hobbyHubDB
-// FeIAOUIR36xEAd5k
 
-const uri = "mongodb+srv://hobbyHubDB:FeIAOUIR36xEAd5k@cluster0.zihmzeh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+
+const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@cluster0.zihmzeh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 
 const client = new MongoClient(uri, {
